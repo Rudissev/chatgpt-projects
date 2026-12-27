@@ -1,2 +1,0 @@
-# chatgpt-projects
-Проекты ChatGPT
