@@ -17,7 +17,7 @@
 
 ## Скриншот
 
-<!-- Upload screenshot.webp alongside this README to display the image. -->
+![Luma Player 1.3 — интерфейс и плейлист](screenshot.webp)
 
 ## Скачать
 
