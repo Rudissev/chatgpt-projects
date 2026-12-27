@@ -63,11 +63,11 @@ macOS 11 Big Sur и новее · Intel и Apple Silicon · ZIP, 36 МБ
 
 **Dark** · В тёмной теме видны папки, форматы файлов и сохранённая позиция просмотра.
 
-![Luma Player 1.4 в тёмной теме с папками в плейлисте](https://raw.githubusercontent.com/Rudissev/rudissev-studio/main/Luma-Player/luma-1.4-dark.webp)
+![Luma Player 1.4 в тёмной теме с папками в плейлисте](./luma-1.4-dark.png)
 
 **Lite** · Компактный светлый плейлист показывает больше файлов без прокрутки.
 
-![Luma Player 1.4 с компактным светлым плейлистом](https://raw.githubusercontent.com/Rudissev/rudissev-studio/main/Luma-Player/luma-1.4-lite.webp)
+![Luma Player 1.4 с компактным светлым плейлистом](./luma-1.4-lite.png)
 
 ## Версии
 
