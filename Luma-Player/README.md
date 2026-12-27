@@ -1,58 +1,76 @@
-# Luma Player
+# Luma Player 1.4
 
-**Лёгкий видеоплеер для macOS с удобным плейлистом и сохранением сеанса.**
+**Видеоплеер для macOS от Rudissev Studio**
 
-[Скачать последнюю версию 1.3](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.3)
+**[Скачать Luma Player 1.4 для macOS ↗](https://github.com/Rudissev/rudissev-studio/releases/download/v1.4/Luma-Player-1.4-macOS.zip)** · [Что нового](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.4) · [Все версии](#версии)
+
+macOS 11 Big Sur и новее · Intel и Apple Silicon · ZIP, 36 МБ
+
+Собрали фильмы и сериалы по папкам? Перетащите их в Luma Player. В плейлисте сохранится привычный порядок папок и сезонов. Даже если свернуть сезон, следующая серия запустится по порядку.
+
+Luma запоминает позицию воспроизведения и скорость для каждого локального видео. Откройте фильм снова, чтобы продолжить с того же места.
 
 ## Возможности
 
-- Воспроизведение MKV, MOV и MP4 на базе VLCKit.
-- Регулировка скорости воспроизведения и громкости.
-- Запоминание позиции и скорости между запусками.
-- Боковой плейлист с добавлением, удалением и сортировкой файлов.
-- Добавление файлов и папок, включая перетаскивание.
-- Автоматический переход к следующему видео.
-- Перемотка на 10 секунд и полноэкранный режим.
-- Тёмный интерфейс с русскоязычным меню.
+- **Плейлист.** Добавляйте файлы и целые папки, меняйте порядок воспроизведения, сворачивайте вложенные папки и регулируйте ширину панели. Кнопка «Очистить плейлист» оставляет файлы на диске и сохраняет историю просмотра.
+- **Видео из сети.** Открывайте прямые ссылки HTTP и HTTPS, смотрите HLS-потоки и выбирайте видео на домашнем DLNA-сервере. Сетевые ссылки остаются в плейлисте до выхода из плеера.
+- **Воспроизведение.** Выбирайте звуковые дорожки и субтитры, меняйте скорость от 0,25× до 4× и включайте автоматический переход к следующему видео.
+- **Пять тем.** В меню «Оформление» доступны компактная Lite, светлая Classic Light, тёмная Dark, чёрная Cinema с золотистыми акцентами и полупрозрачная Liquid Glass. Плеер запоминает выбранную тему и ширину панели.
 
-## Скриншот
+## Форматы
 
-![Luma Player 1.3 — интерфейс и плейлист](screenshot.webp)
+MP4, MKV, AVI, MOV, WMV, WebM, M4V, MPEG, MPG, TS, MTS, M2TS, 3GP, FLV, VOB, OGV, ASF, RM, RMVB, DIVX, XVID, F4V, MXF, DV, HEVC, HLS (M3U8), M4P, M2V, MPG2 и MPG4.
 
-## Скачать
+Воспроизведение зависит от кодеков внутри файла. Поддерживаются только файлы M4P без DRM.
 
-| Версия | Изменения | Релиз |
-| --- | --- | --- |
-| 1.3 | Папки и перетаскивание | [Скачать](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.3) |
-| 1.2 | Управление скоростью клавишами | [Скачать](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.2) |
-| 1.1 | Плейлист и сортировка | [Скачать](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.1) |
-| 1.0 | Базовое воспроизведение и сохранение сеанса | [Скачать](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.0) |
+## Скриншоты
+
+**Dark** · В тёмной теме видны папки, форматы файлов и сохранённая позиция просмотра.
+
+![Luma Player 1.4 в тёмной теме с папками в плейлисте](luma-1.4-dark.webp)
+
+**Lite** · Компактный светлый плейлист показывает больше файлов без прокрутки.
+
+![Luma Player 1.4 с компактным светлым плейлистом](luma-1.4-lite.webp)
+
+## Версии
+
+| Версия | Что изменилось |
+| --- | --- |
+| [1.4](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.4) | Вложенные папки, очистка плейлиста, пять тем, сетевое видео и расширенный список форматов |
+| [1.3](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.3) | Добавление папок и перетаскивание файлов |
+| [1.2](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.2) | Управление скоростью с клавиатуры |
+| [1.1](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.1) | Боковой плейлист и сортировка |
+| [1.0](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.0) | Воспроизведение видео и сохранение сеанса |
 
 ## Установка
 
-1. Скачайте ZIP из раздела Releases.
-2. Распакуйте архив.
-3. Переместите Luma Player.app в папку Applications.
-4. Запустите приложение. Если macOS блокирует запуск, проверьте происхождение файла и разрешите запуск конкретного приложения в настройках безопасности.
+1. Скачайте ZIP для macOS и распакуйте его.
+2. Перенесите Luma Player.app в папку «Программы».
+3. Откройте плеер и перетащите в него видео или папку.
 
-## Системные требования
+Минимальная версия системы по Info.plist — macOS 11 Big Sur. Сборка Universal рассчитана также на Monterey 12, Ventura 13, Sonoma 14, Sequoia 15 и Tahoe 26. Работа на каждой версии отдельно не проверялась.
 
-- macOS 11 Big Sur или новее (Monterey 12, Ventura 13, Sonoma 14, Sequoia 15, Tahoe 26).
-- Intel (x86_64) и Apple Silicon (arm64): Universal Binary, Rosetta 2 не требуется.
-- macOS Catalina 10.15 и более ранние версии не поддерживаются.
+## Быстрые команды
 
-Минимальная версия подтверждена Info.plist всех четырёх сборок; архитектуры подтверждены бинарными файлами. Работа на каждой версии macOS отдельно не тестировалась.
-
-## Управление
-
-Клавиши `-` и `+` меняют скорость. Нижняя панель содержит воспроизведение, паузу, переход между файлами, перемотку, громкость и выбор скорости. Добавляйте видео через кнопку «Добавить» или перетаскиванием.
+| Клавиши | Действие |
+| --- | --- |
+| ⌘O | Открыть файлы или папки |
+| ⇧⌘O | Добавить в плейлист |
+| ⌘L | Показать или скрыть плейлист |
+| ⌘U | Открыть ссылку или HLS-поток |
+| ⌘K | Найти DLNA-сервер |
+| Пробел | Пауза или продолжение просмотра |
+| − / + | Уменьшить или увеличить скорость |
+| 1 | Вернуть обычную скорость |
+| F | Включить или выключить полноэкранный режим |
 
 ## English
 
-System requirements: macOS 11 Big Sur or later; Intel and Apple Silicon (Universal Binary). Individual macOS releases have not been independently tested.
-
-Luma Player is a lightweight macOS video player powered by VLCKit, with MKV, MOV and MP4 playback, adjustable speed, session restoration, a sidebar playlist, folder import and drag-and-drop support. Download the ZIP from Releases, extract it and move the application to Applications.
+Luma Player is a macOS video player with folder playlists, per-file playback memory, five themes, HLS streaming and DLNA browsing. Requires macOS 11 or later on Intel or Apple Silicon. Extract the ZIP and move Luma Player.app to Applications.
 
 ## Сторонние компоненты
 
-VLCKit — сторонняя библиотека; сведения о лицензиях следует смотреть в комплекте поставки.
+В комплект входит VLCKit от VideoLAN. Сведения о лицензиях находятся в папке Contents/Resources приложения, в файлах Notices.txt и LGPL-2.1.txt.
+
+**© 2026 Rudissev Studio**
