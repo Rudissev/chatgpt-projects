@@ -2,7 +2,7 @@
 
 **Лёгкий видеоплеер для macOS с удобным плейлистом и сохранением сеанса.**
 
-[Скачать последнюю версию 1.3](https://github.com/Rudissev/chatgpt-projects/releases/tag/v1.3)
+[Скачать последнюю версию 1.3](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.3)
 
 ## Возможности
 
@@ -17,16 +17,16 @@
 
 ## Скриншот
 
-![Luma Player 1.3 — интерфейс и плейлист](screenshot.webp)
+![Luma Player 1.3 — интерфейс и плейлист](screenshot%20%281%29.webp)
 
 ## Скачать
 
 | Версия | Изменения | Релиз |
 | --- | --- | --- |
-| 1.3 | Папки и перетаскивание | [Скачать](https://github.com/Rudissev/chatgpt-projects/releases/tag/v1.3) |
-| 1.2 | Управление скоростью клавишами | [Скачать](https://github.com/Rudissev/chatgpt-projects/releases/tag/v1.2) |
-| 1.1 | Плейлист и сортировка | [Скачать](https://github.com/Rudissev/chatgpt-projects/releases/tag/v1.1) |
-| 1.0 | Базовое воспроизведение и сохранение сеанса | [Скачать](https://github.com/Rudissev/chatgpt-projects/releases/tag/v1.0) |
+| 1.3 | Папки и перетаскивание | [Скачать](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.3) |
+| 1.2 | Управление скоростью клавишами | [Скачать](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.2) |
+| 1.1 | Плейлист и сортировка | [Скачать](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.1) |
+| 1.0 | Базовое воспроизведение и сохранение сеанса | [Скачать](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.0) |
 
 ## Установка
 
