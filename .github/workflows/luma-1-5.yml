@@ -1,0 +1,23 @@
+name: Publish Luma Player 1.5 for macOS
+on:
+  push:
+    branches: [main]
+    paths: ['Luma-Player/dist/1.5/part12']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish macOS ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          cat Luma-Player/dist/1.5/part?? > Luma-Player-1.5-macOS.zip
+          echo '8bdccb6edfc6e8e0a30ab67ffc6b451c6ea70fae44a2b4792921882e4f449310  Luma-Player-1.5-macOS.zip' | sha256sum -c -
+          unzip -tq Luma-Player-1.5-macOS.zip
+          gh release create v1.5 Luma-Player-1.5-macOS.zip --target "$GITHUB_SHA" --title "Luma Player 1.5 for macOS" --notes-file Luma-Player/Release-1.5.md --latest
