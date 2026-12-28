@@ -8,7 +8,24 @@
 
 macOS 11 Big Sur и новее · Intel и Apple Silicon · Universal · Русский интерфейс
 
-![Сведения о медиа слева и часы справа поверх видео](./screenshots/media-info-clock.png)
+## Скриншоты
+
+Нажмите на снимок, чтобы открыть его в полном размере.
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="./screenshots/media-info-clock.png"><img src="./screenshots/media-info-clock.png" alt="Информация о медиа и часы" width="100%"></a><br><strong>Информация о медиа и часы</strong></td>
+<td width="50%" align="center"><a href="./screenshots/local-playlist.png"><img src="./screenshots/local-playlist.png" alt="Локальный плейлист" width="100%"></a><br><strong>Локальный плейлист</strong></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="./screenshots/epg-my-channels.png"><img src="./screenshots/epg-my-channels.png" alt="EPG · Мои каналы" width="100%"></a><br><strong>EPG · Мои каналы</strong></td>
+<td width="50%" align="center"><a href="./screenshots/epg-all.png"><img src="./screenshots/epg-all.png" alt="EPG · Весь каталог" width="100%"></a><br><strong>EPG · Весь каталог</strong></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="./screenshots/iptv-gold.png"><img src="./screenshots/iptv-gold.png" alt="IPTV · Золотистая тема" width="100%"></a><br><strong>IPTV · Золотистая тема</strong></td>
+<td width="50%" align="center"><a href="./screenshots/iptv-purple.png"><img src="./screenshots/iptv-purple.png" alt="IPTV · Сиреневая тема" width="100%"></a><br><strong>IPTV · Сиреневая тема</strong></td>
+</tr>
+</table>
 
 **Информация о медиа и часы.** Нажмите `⌘I`, чтобы увидеть сведения о видео, включая разрешение и кодек. Клавиши `⌘T` управляют часами независимо от панели сведений. Для часов можно выбрать угол экрана.
 
@@ -25,21 +42,9 @@ macOS 11 Big Sur и новее · Intel и Apple Silicon · Universal · Рус�
 
 Плейлисты и программу передач предоставляет ваш провайдер. Их можно удалить из плеера по отдельности. Исходные файлы останутся на диске.
 
-## Скриншоты
-
-Нажмите на изображение, чтобы рассмотреть интерфейс в полном размере.
-
-| Расписание ваших каналов | Весь каталог EPG |
-| --- | --- |
-| [![Программа передач для каналов плейлиста](./screenshots/epg-my-channels.png)](./screenshots/epg-my-channels.png) | [![Все каналы источника XMLTV](./screenshots/epg-all.png)](./screenshots/epg-all.png) |
-| **IPTV в золотистых тонах** | **IPTV в сиреневых тонах** |
-| [![Тёмная панель с золотистыми акцентами](./screenshots/iptv-gold.png)](./screenshots/iptv-gold.png) | [![Сиреневая панель с поиском и избранным](./screenshots/iptv-purple.png)](./screenshots/iptv-purple.png) |
-
 **Десять тем** в меню «Оформление» — Lite, Classic Light, Dark, Cinema, Liquid Glass, Шалфей, Лавандовый вечер, Персиковый чай, Северное сияние и Акварель.
 
 ### Фильмы, сериалы и лекции
-
-![Локальный плейлист с вложенными папками справа от видео](./screenshots/local-playlist.png)
 
 - **Папки и очередь.** Перетащите папку из Finder. Сезоны можно свернуть и включить автоматический переход к следующей серии. Ширину панели можно менять.
 - **Семь вариантов сортировки.** По имени в обоих направлениях, по формату, размеру, дате изменения или порядку добавления в обоих направлениях. Удаление строк из списка сохраняет файлы на диске.
