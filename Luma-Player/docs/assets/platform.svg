@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="30" viewBox="0 0 470 30" font-family="Helvetica Neue,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+<rect x="0" width="62" height="30" rx="15" fill="#e4f0ff"/><text x="31" y="20" fill="#0057ad">1.5.1</text>
+<rect x="69" width="94" height="30" rx="15" fill="#edf0f5"/><text x="116" y="20" fill="#354154">macOS 11+</text>
+<rect x="170" width="167" height="30" rx="15" fill="#edf0f5"/><text x="253.5" y="20" fill="#354154">Intel + Apple Silicon</text>
+<rect x="344" width="60" height="30" rx="15" fill="#ddf7ee"/><text x="374" y="20" fill="#006d52">IPTV</text>
+<rect x="411" width="59" height="30" rx="15" fill="#f0e9ff"/><text x="440.5" y="20" fill="#6335b0">EPG</text></svg>

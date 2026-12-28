@@ -1,0 +1,17 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="glass" x2="0.76" y2="1"><stop stop-color="#32425c"/><stop offset="0.55" stop-color="#101829"/><stop offset="1" stop-color="#070d18"/></linearGradient>
+ <linearGradient id="rim" x2=".28" y2="1"><stop stop-color="#59728d"/><stop offset="1" stop-color="#182437"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#06dbb8" stop-opacity=".36"/><stop offset="1" stop-color="#69adc7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="body" x1="0" x2=".42" y1="0" y2="1"><stop stop-color="#d2fff5"/><stop offset=".44" stop-color="#49f4d0"/><stop offset="1" stop-color="#18b6e0"/></linearGradient>
+ <linearGradient id="base" x2=".9" y2=".43"><stop stop-color="#278ceb"/><stop offset=".6" stop-color="#2551cd"/><stop offset="1" stop-color="#012b66"/></linearGradient>
+ <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feGaussianBlur stdDeviation="15"/></filter>
+</defs>
+<rect x="101" y="125" width="822" height="822" rx="188" opacity=".34" filter="url(#shadow)"/>
+<rect x="101" y="101" width="822" height="822" rx="188" fill="url(#glass)" stroke="url(#rim)" stroke-width="6"/>
+<circle cx="495" cy="500" r="418" fill="url(#light)"/>
+<path d="M259 394 Q259 313 335 352 L656 533 Q706 561 656 593 L335 778 Q259 821 259 732Z" fill="url(#base)"/>
+<path d="M355 306 Q355 219 435 264 L768 456 Q844 501 768 547 L435 740 Q355 784 355 697Z" fill="url(#body)"/>
+<path d="M435 390 L608 488 Q627 501 608 514 L435 612Z" fill="#101e34"/>
+<path d="M435 390 L608 488 Q627 501 608 514 L435 462Z" fill="#245570"/>
+</svg>

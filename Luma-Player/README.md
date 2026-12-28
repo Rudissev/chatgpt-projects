@@ -1,16 +1,28 @@
-# Luma Player 1.5.1
+<p align="center">
+  <img src="./docs/assets/luma.svg" width="108" alt="Значок Luma Player">
+</p>
 
-**Видеоплеер и IPTV для Mac** · Rudissev Studio
+<h1 align="center">Luma Player</h1>
 
-Смотрите фильмы с диска и домашнего сервера, переключайтесь на прямой эфир и открывайте расписание передач прямо в плеере. Luma запоминает, где вы остановились в каждом видео, и обновляет каналы и телепрограмму при запуске.
+<p align="center"><strong>Фильмы, сериалы и прямой эфир на Mac</strong><br>
+Продолжайте фильм с места остановки или возвращайтесь к последнему каналу IPTV.</p>
 
-**[Скачать Luma Player 1.5.1 для macOS](https://github.com/Rudissev/rudissev-studio/releases/download/v1.5.1/Luma-Player-1.5.1-macOS.zip)** · [Установка](#установка) · [Скриншоты](#скриншоты) · [Управление](#управление) · [Все версии](#история-версий)
+<p align="center">
+  <img src="./docs/assets/platform.svg" width="470" alt="Версия 1.5.1 · macOS 11+ · Intel и Apple Silicon · IPTV · EPG">
+</p>
 
-macOS 11 Big Sur и новее · Intel и Apple Silicon · Universal · Русский интерфейс
+<p align="center">
+  <a href="https://github.com/Rudissev/rudissev-studio/releases/download/v1.5.1/Luma-Player-1.5.1-macOS.zip"><img src="./docs/assets/download.svg" width="244" alt="Скачать Luma Player 1.5.1 для Mac"></a><br>
+  <a href="https://github.com/Rudissev/rudissev-studio/releases/download/v1.5.1/Luma-Player-1.5.1-macOS.zip">Luma Player 1.5.1</a> · ZIP · 36,2 МБ · Русский интерфейс
+</p>
+
+<p align="center">
+  <a href="#скриншоты">Скриншоты</a> &nbsp; · &nbsp; <a href="#установка">Установка</a> &nbsp; · &nbsp; <a href="#управление">Управление</a> &nbsp; · &nbsp; <a href="#история-версий">Все версии</a>
+</p>
 
 ## Скриншоты
 
-Нажмите на снимок, чтобы открыть его в полном размере.
+Нажмите на снимок, чтобы рассмотреть детали.
 
 <table>
 <tr>
@@ -27,17 +39,43 @@ macOS 11 Big Sur и новее · Intel и Apple Silicon · Universal · Рус�
 </tr>
 </table>
 
-**Информация о медиа и часы.** Нажмите `⌘I`, чтобы увидеть сведения о видео, включая разрешение и кодек. Клавиши `⌘T` управляют часами независимо от панели сведений. Для часов можно выбрать угол экрана.
-
 ## Что нового в 1.5.1
 
 - **Возврат к IPTV.** Если перед выходом вы смотрели канал из сохранённого плейлиста, при следующем запуске Luma откроет этот канал вместо последнего локального файла. Включите «Файл → Продолжать просмотр при запуске». Если канал недоступен, плеер предложит выбрать другой.
 - **Меню поверх видео.** Нажмите правую кнопку мыши или удерживайте Control при щелчке. В меню можно изменить скорость, выбрать звуковую дорожку и субтитры, настроить экран и оформление, открыть каналы IPTV или телепрограмму.
 - **Меньше сетевых запросов.** Для воспроизводимых медиа отключён автоматический поиск метаданных в сети через VLC. Обновление IPTV и EPG работает по-прежнему.
 
-## IPTV и телепрограмма
+## Установка
 
-В боковой панели теперь две вкладки. В **«Плейлисте»** остаются ваши файлы и папки, а в **IPTV** собраны каналы, категории, поиск и избранное. Рядом с каналом видно, какая передача идёт сейчас и во сколько она началась.
+1. Скачайте архив для Mac и распакуйте его в Finder.
+2. Перенесите **Luma Player 1.5.1.app** в «Программы». VLC уже входит в комплект в виде библиотеки VLCKit.
+3. Откройте приложение. Для доступа к домашнему серверу разрешите плееру работу в локальной сети.
+
+> Сборка 12 имеет локальную подпись ad hoc. Нотаризация Apple отсутствует, поэтому macOS может заблокировать первый запуск.
+
+<details>
+<summary><strong>Проверка целостности архива</strong></summary>
+
+SHA-256 архива `Luma-Player-1.5.1-macOS.zip`
+
+`636a2497cae46b41153322d293f634fed777cb1264b0e51a57b25061ec6752eb`
+
+</details>
+
+## Возможности
+
+**Фильмы и сериалы.** Перетащите папку с сезонами из Finder. Luma сохранит структуру папок и запомнит позицию и скорость для каждого видео. Для просмотра с домашнего сервера откройте DLNA через `⌘K`.
+
+**Прямой эфир.** Загрузите список каналов и подключите программу передач. Рядом с названием канала появится текущая передача, а в отдельном окне можно посмотреть расписание на выбранную дату.
+
+**Информация о медиа и часы.** Нажмите `⌘I`, чтобы увидеть сведения о видео, включая разрешение и кодек. Клавиши `⌘T` управляют часами независимо от панели сведений. Для часов можно выбрать угол экрана.
+
+**Десять тем** в меню «Оформление» — Lite, Classic Light, Dark, Cinema, Liquid Glass, Шалфей, Лавандовый вечер, Персиковый чай, Северное сияние и Акварель.
+
+<details>
+<summary><strong>Как настроить IPTV и телепрограмму EPG</strong></summary>
+
+В боковой панели две вкладки. В **«Плейлисте»** остаются ваши файлы и папки, а в **IPTV** собраны каналы, категории, поиск и избранное. Рядом с каналом видно, какая передача идёт сейчас и во сколько она началась.
 
 ### Как настроить телевидение
 
@@ -48,9 +86,10 @@ macOS 11 Big Sur и новее · Intel и Apple Silicon · Universal · Рус�
 
 Плейлисты и программу передач предоставляет ваш провайдер. Их можно удалить из плеера по отдельности. Исходные файлы останутся на диске.
 
-**Десять тем** в меню «Оформление» — Lite, Classic Light, Dark, Cinema, Liquid Glass, Шалфей, Лавандовый вечер, Персиковый чай, Северное сияние и Акварель.
+</details>
 
-### Фильмы, сериалы и лекции
+<details>
+<summary><strong>Плейлисты, воспроизведение и домашняя сеть</strong></summary>
 
 - **Папки и очередь.** Перетащите папку из Finder. Сезоны можно свернуть и включить автоматический переход к следующей серии. Ширину панели можно менять.
 - **Семь вариантов сортировки.** По имени в обоих направлениях, по формату, размеру, дате изменения или порядку добавления в обоих направлениях. Удаление строк из списка сохраняет файлы на диске.
@@ -58,7 +97,10 @@ macOS 11 Big Sur и новее · Intel и Apple Silicon · Universal · Рус�
 - **Воспроизведение.** Доступны 16 скоростей от 0,25× до 4×, выбор звуковой дорожки и субтитров, перемотка и полноэкранный режим.
 - **Сеть.** Через `⌘U` откройте прямую ссылку HTTP, HTTPS или HLS. Для просмотра каталога домашнего сервера нажмите `⌘K`. Mac и сервер DLNA должны находиться в одной сети.
 
-## Форматы
+</details>
+
+<details>
+<summary><strong>Все 36 расширений файлов и плейлистов</strong></summary>
 
 Плеер распознаёт 36 расширений файлов и плейлистов.
 
@@ -74,19 +116,14 @@ macOS 11 Big Sur и новее · Intel и Apple Silicon · Universal · Рус�
 
 Расширение определяет, какие файлы появятся в списке. Воспроизведение зависит от кодеков внутри файла и возможностей VLCKit. Для M4P подходят файлы без DRM.
 
-## Установка
-
-1. Скачайте архив для Mac и распакуйте его в Finder.
-2. Перенесите **Luma Player 1.5.1.app** в «Программы». VLC уже входит в комплект в виде библиотеки VLCKit.
-3. Откройте приложение. Для доступа к домашнему серверу разрешите плееру работу в локальной сети.
-
-> Сборка 12 имеет локальную подпись ad hoc. Нотаризация Apple отсутствует, поэтому macOS может заблокировать первый запуск.
-
-SHA-256 архива `Luma-Player-1.5.1-macOS.zip`
-
-`636a2497cae46b41153322d293f634fed777cb1264b0e51a57b25061ec6752eb`
+</details>
 
 ## Управление
+
+Нажмите **Пробел** для паузы, **F** для полного экрана или **⌘G** для телепрограммы.
+
+<details>
+<summary><strong>Все сочетания клавиш</strong></summary>
 
 | Клавиши | Действие |
 | --- | --- |
@@ -108,56 +145,67 @@ SHA-256 архива `Luma-Player-1.5.1-macOS.zip`
 
 Когда выделен плейлист, стрелки перемещают выделение и раскрывают папки. Enter открывает выбранную запись, Delete убирает её из очереди.
 
+</details>
+
 ## История версий
+
+| Версия | Основные изменения | Скачать для Mac |
+| :--- | :--- | :---: |
+| [1.5.1](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.5.1) | Возврат к последнему каналу и быстрое меню | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.5.1/Luma-Player-1.5.1-macOS.zip) |
+| [1.5](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.5) | IPTV и телепрограмма | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.5/Luma-Player-1.5-macOS.zip) |
+| [1.4](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.4) | Сетевое видео и вложенные папки | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.4/Luma-Player-1.4-macOS.zip) |
+| [1.3](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.3) | Папки и перетаскивание | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.3/Luma-Player-1.3-macOS.zip) |
+| [1.2](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.2) | Скорость с клавиатуры | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.2/Luma-Player-1.2-macOS.zip) |
+| [1.1](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.1) | Боковой плейлист | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.1/Luma-Player-1.1-macOS.zip) |
+| [1.0](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.0) | Первый выпуск | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.0/Luma-Player-1.0-macOS.zip) |
+
+<details>
+<summary><strong>Подробная история изменений с 1.0 до 1.5.1</strong></summary>
 
 ### 1.5.1 · Возврат к последнему каналу и быстрое меню
 
 Исправлено восстановление сеанса IPTV. Настройки воспроизведения теперь доступны по правому щелчку на видео. Отключён сетевой поиск метаданных VLC.
 
-[Скачать 1.5.1 для Mac](https://github.com/Rudissev/rudissev-studio/releases/download/v1.5.1/Luma-Player-1.5.1-macOS.zip)
-
 ### 1.5 · IPTV и телепрограмма
 
 Открывайте M3U и M3U8 из файла или по ссылке, ищите каналы по имени и номеру, отмечайте избранное. Подключите XMLTV, чтобы видеть текущую передачу и расписание по дням. Плеер сохраняет оба источника и обновляет их при запуске. Часы и сведения о видео включаются независимо. В меню оформления теперь десять тем.
-
-[Скачать 1.5 для Mac](https://github.com/Rudissev/rudissev-studio/releases/download/v1.5/Luma-Player-1.5-macOS.zip)
 
 ### 1.4 · Сетевое видео и вложенные папки
 
 Появились прямые ссылки, HLS и поиск медиасерверов DLNA. В плейлисте можно сворачивать папки сезонов, менять ширину панели и очищать очередь. Добавлены пять тем, расширена поддержка форматов до 35 расширений.
 
-[Скачать 1.4 для Mac](https://github.com/Rudissev/rudissev-studio/releases/download/v1.4/Luma-Player-1.4-macOS.zip)
-
 ### 1.3 · Папки и перетаскивание
 
 В окне выбора теперь доступны целые каталоги. Чтобы добавить несколько серий за один раз, перетащите файлы или папку из Finder в окно Luma Player.
-
-[Скачать 1.3 для Mac](https://github.com/Rudissev/rudissev-studio/releases/download/v1.3/Luma-Player-1.3-macOS.zip)
 
 ### 1.2 · Скорость с клавиатуры
 
 Клавиши `−` и `+` позволяют замедлить сложный фрагмент или ускорить знакомую часть лекции, не открывая меню.
 
-[Скачать 1.2 для Mac](https://github.com/Rudissev/rudissev-studio/releases/download/v1.2/Luma-Player-1.2-macOS.zip)
-
 ### 1.1 · Боковой плейлист
 
 Появилась очередь видео справа от окна просмотра. Можно добавлять файлы, сортировать список, выбирать следующую запись и убирать лишние строки.
-
-[Скачать 1.1 для Mac](https://github.com/Rudissev/rudissev-studio/releases/download/v1.1/Luma-Player-1.1-macOS.zip)
 
 ### 1.0 · Первый выпуск
 
 Откройте локальное видео на Mac, выберите скорость и поставьте фильм на паузу. Плеер запоминает позицию и скорость, чтобы продолжить просмотр после перезапуска.
 
-[Скачать 1.0 для Mac](https://github.com/Rudissev/rudissev-studio/releases/download/v1.0/Luma-Player-1.0-macOS.zip)
+</details>
 
-## English
+<details>
+<summary><strong>English</strong></summary>
 
 Luma Player for macOS combines folder playlists, per-file playback memory, IPTV, XMLTV guides, HLS streaming and DLNA browsing. The universal app runs on Intel and Apple Silicon Macs with macOS 11 or later. Bring your own channel list and guide.
 
-## Компоненты и лицензии
+</details>
+
+<details>
+<summary><strong>Компоненты и лицензии</strong></summary>
 
 В комплект входит VLCKit 3.7.3 от VideoLAN (libVLC 3.0.23). Уведомления и лицензии находятся в `Contents/Resources/Notices.txt` и `LGPL-2.1.txt`, исходные файлы плеера — в `Contents/Resources/Source`.
 
-**© 2026 Rudissev Studio**
+</details>
+
+---
+
+<p align="center"><strong>Rudissev Studio</strong><br>© 2026</p>
