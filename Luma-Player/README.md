@@ -8,12 +8,12 @@
 Продолжайте фильм с места остановки или возвращайтесь к последнему каналу IPTV.</p>
 
 <p align="center">
-  <img src="./docs/assets/platform.svg" width="470" alt="Версия 1.5.1 · macOS 11+ · Intel и Apple Silicon · IPTV · EPG">
+  <img src="./docs/assets/platform.svg" width="470" alt="Версия 1.6 · macOS 11+ · Intel и Apple Silicon · IPTV · EPG">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rudissev/rudissev-studio/releases/download/v1.5.1/Luma-Player-1.5.1-macOS.zip"><img src="./docs/assets/download.svg" width="244" alt="Скачать Luma Player 1.5.1 для Mac"></a><br>
-  <a href="https://github.com/Rudissev/rudissev-studio/releases/download/v1.5.1/Luma-Player-1.5.1-macOS.zip">Luma Player 1.5.1</a> · ZIP · 36,2 МБ · Русский интерфейс
+  <a href="https://github.com/Rudissev/rudissev-studio/releases/download/v1.6/Luma-Player-1.6-macOS.zip"><img src="./docs/assets/download.svg" width="244" alt="Скачать Luma Player 1.6 для Mac"></a><br>
+  <a href="https://github.com/Rudissev/rudissev-studio/releases/download/v1.6/Luma-Player-1.6-macOS.zip">Luma Player 1.6</a> · ZIP · 34,68 МиБ · Русский интерфейс
 </p>
 
 <p align="center">
@@ -39,26 +39,28 @@
 </tr>
 </table>
 
-## Что нового в 1.5.1
+## Что нового в 1.6
 
-- **Возврат к IPTV.** Если перед выходом вы смотрели канал из сохранённого плейлиста, при следующем запуске Luma откроет этот канал вместо последнего локального файла. Включите «Файл → Продолжать просмотр при запуске». Если канал недоступен, плеер предложит выбрать другой.
-- **Меню поверх видео.** Нажмите правую кнопку мыши или удерживайте Control при щелчке. В меню можно изменить скорость, выбрать звуковую дорожку и субтитры, настроить экран и оформление, открыть каналы IPTV или телепрограмму.
-- **Меньше сетевых запросов.** Для воспроизводимых медиа отключён автоматический поиск метаданных в сети через VLC. Обновление IPTV и EPG работает по-прежнему.
+- **Поиск по EPG.** Находите передачи и фильмы в телепрограмме.
+- **Интеграция с браузером.** Открывайте видео из совместимых веб-приложений через протокол `lumaplayer://`.
+- **Плейлисты.** Дополнительные возможности размещения панели и отдельное окно.
+- **Управление окнами.** Расширенные настройки просмотра.
+- **Сетевое видео.** Улучшения обработки медиапотоков.
 
 ## Установка
 
 1. Скачайте архив для Mac и распакуйте его в Finder.
-2. Перенесите **Luma Player 1.5.1.app** в «Программы». VLC уже входит в комплект в виде библиотеки VLCKit.
+2. Перенесите **Luma Player.app** в «Программы». VLC уже входит в комплект в виде библиотеки VLCKit.
 3. Откройте приложение. Для доступа к домашнему серверу разрешите плееру работу в локальной сети.
 
-> Сборка 12 имеет локальную подпись ad hoc. Нотаризация Apple отсутствует, поэтому macOS может заблокировать первый запуск.
+> Сборка 18 имеет локальную подпись ad hoc. Нотаризация Apple отсутствует, поэтому macOS может заблокировать первый запуск.
 
 <details>
 <summary><strong>Проверка целостности архива</strong></summary>
 
-SHA-256 архива `Luma-Player-1.5.1-macOS.zip`
+SHA-256 архива `Luma-Player-1.6-macOS.zip`
 
-`636a2497cae46b41153322d293f634fed777cb1264b0e51a57b25061ec6752eb`
+`4b0354229f57135285a20e22269626277a1d171ebcea7158e7bbacde186e8d62`
 
 </details>
 
@@ -151,6 +153,7 @@ SHA-256 архива `Luma-Player-1.5.1-macOS.zip`
 
 | Версия | Основные изменения | Скачать для Mac |
 | :--- | :--- | :---: |
+| [1.6](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.6) | Поиск EPG, интеграция с браузером и управление окнами | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.6/Luma-Player-1.6-macOS.zip) |
 | [1.5.1](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.5.1) | Возврат к последнему каналу и быстрое меню | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.5.1/Luma-Player-1.5.1-macOS.zip) |
 | [1.5](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.5) | IPTV и телепрограмма | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.5/Luma-Player-1.5-macOS.zip) |
 | [1.4](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.4) | Сетевое видео и вложенные папки | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.4/Luma-Player-1.4-macOS.zip) |
@@ -160,7 +163,11 @@ SHA-256 архива `Luma-Player-1.5.1-macOS.zip`
 | [1.0](https://github.com/Rudissev/rudissev-studio/releases/tag/v1.0) | Первый выпуск | [ZIP](https://github.com/Rudissev/rudissev-studio/releases/download/v1.0/Luma-Player-1.0-macOS.zip) |
 
 <details>
-<summary><strong>Подробная история изменений с 1.0 до 1.5.1</strong></summary>
+<summary><strong>Подробная история изменений с 1.0 до 1.6</strong></summary>
+
+### 1.6 · Новый уровень удобства
+
+Поиск по телепрограмме, открытие видео из совместимых веб-приложений, дополнительные настройки плейлистов и окон, улучшения сетевого воспроизведения.
 
 ### 1.5.1 · Возврат к последнему каналу и быстрое меню
 
